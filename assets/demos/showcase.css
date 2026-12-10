@@ -1,0 +1,10 @@
+.demo-stage { margin: 0; position: relative; overflow: hidden; border-radius: 14px; background: #141718; color: white; }
+.demo-stage video { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; }
+.demo-stage figcaption { padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.demo-stage h3 { margin: 0; font-size: clamp(18px, 3vw, 25px); color: inherit; }
+.demo-stage a { color: white; font-size: 14px; text-decoration: underline; white-space: nowrap; }
+.demo-options { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
+.demo-options button { display: flex; align-items: center; gap: 9px; padding: 6px; border: 1px solid #ccc; border-radius: 7px; background: white; color: #242424; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+.demo-options button[aria-pressed="true"] { background: #192321; color: white; border-color: #192321; }
+.demo-options img { width: 38%; max-width: 76px; aspect-ratio: 16/10; border-radius: 3px; object-fit: cover; }
+@media(max-width: 650px) { .demo-options { grid-template-columns: repeat(2,minmax(0,1fr)); } .demo-stage figcaption { padding: 12px; } }
