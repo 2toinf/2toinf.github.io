@@ -19,6 +19,12 @@
   <link rel="icon" type="image/jpeg" href="assets/jinliang-profile.jpg">
   <link rel="preload" href="assets/jinliang-full.jpg" as="image">
   <link rel="stylesheet" href="main.css?v=20260723-icons">
+  <style>
+    .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 24px; }
+    .demo-grid figure { margin: 0; min-width: 0; }
+    .demo-grid video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #151515; border-radius: 8px; }
+    .demo-grid figcaption { margin-top: 10px; }
+  </style>
 </head>
 
 <body>
@@ -65,6 +71,24 @@
       </div>
       <div class="portrait-frame">
         <img class="portrait" src="assets/jinliang-full.jpg" alt="Portrait of Jinliang Zheng" width="800" height="1200">
+      </div>
+    </section>
+
+    <section class="section" id="demos" aria-labelledby="demos-title">
+      <h2 id="demos-title">Robot demos</h2>
+      <div class="demo-grid">
+        <figure>
+          <video controls playsinline preload="none" poster="https://pbs.twimg.com/media/HWLHGiVa4AAAXNw.jpg" aria-labelledby="basal-demo">
+            <source src="https://video.twimg.com/amplify_video/2117471842072236032/vid/avc1/1280x720/H59vSiO9LJcrUilb.mp4?tag=29" type="video/mp4">
+          </video>
+          <figcaption id="basal-demo"><strong>Hello, BASAL!</strong><br>Our team’s first public robot demo. <a href="https://x.com/BasalINT/status/2117598920402706657">Original video</a></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="metadata" aria-labelledby="xvla-demo">
+            <source src="https://thu-air-dream.github.io/X-VLA/sources/demo.mp4#t=3" type="video/mp4">
+          </video>
+          <figcaption id="xvla-demo"><strong>X-VLA</strong><br>A look at our vision-language-action model on real robots. <a href="https://thu-air-dream.github.io/X-VLA/">Project page</a></figcaption>
+        </figure>
       </div>
     </section>
 
