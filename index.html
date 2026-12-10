@@ -19,8 +19,8 @@
   <link rel="icon" type="image/jpeg" href="assets/jinliang-profile.jpg">
   <link rel="preload" href="assets/jinliang-full.jpg" as="image">
   <link rel="stylesheet" href="main.css?v=20260723-icons">
-  <link rel="stylesheet" href="assets/demos/showcase.css?v=gallery">
-  <script defer src="assets/demos/showcase.js?v=gallery"></script>
+  <link rel="stylesheet" href="assets/demos/showcase.css?v=films">
+  <script defer src="assets/demos/showcase.js?v=films"></script>
 </head>
 
 <body>
@@ -72,27 +72,23 @@
 
     <section class="section" id="demos" aria-labelledby="demos-title">
       <h2 id="demos-title">Robot demos</h2>
-      <div class="demo-gallery">
-        <figure class="demo-piece">
-          <a class="demo-cover" href="assets/demos/typing.mp4" aria-label="Play: Typing on a keyboard"><img src="assets/demos/typing.webp" alt="" loading="lazy" width="854" height="480"></a>
-          <figcaption><a href="https://x.com/wuji_global/status/2126161637845684349">Typing on a keyboard</a><small>BASAL · WUJI hands</small></figcaption>
-        </figure>
-        <figure class="demo-piece">
-          <a class="demo-cover" href="assets/demos/xvla.mp4" aria-label="Play: Folding cloth"><img src="assets/demos/xvla.webp" alt="" loading="lazy" width="854" height="480"></a>
-          <figcaption><a href="https://thu-air-dream.github.io/X-VLA/">Folding cloth</a><small>X-VLA</small></figcaption>
-        </figure>
-        <figure class="demo-piece">
-          <a class="demo-cover" href="assets/demos/basal.mp4" aria-label="Play: Hello, BASAL!"><img src="assets/demos/basal.webp" alt="" loading="lazy" width="854" height="480"></a>
-          <figcaption><a href="https://x.com/BasalINT/status/2117598920402706657">Hello, BASAL!</a><small>BASAL team demo</small></figcaption>
-        </figure>
-        <figure class="demo-piece">
-          <a class="demo-cover" href="assets/demos/uniact.mp4" aria-label="Play: Putting an eggplant in a pot"><img src="assets/demos/uniact.webp" alt="" loading="lazy" width="854" height="480"></a>
-          <figcaption><a href="https://2toinf.github.io/UniAct/">Putting an eggplant in a pot</a><small>UniAct · WidowX</small></figcaption>
-        </figure>
-        <figure class="demo-piece">
-          <a class="demo-cover" href="assets/demos/decision.mp4" aria-label="Play: Opening a microwave"><img src="assets/demos/decision.webp" alt="" loading="lazy" width="854" height="480"></a>
-          <figcaption><a href="https://2toinf.github.io/DecisionNCE/">Opening a microwave</a><small>DecisionNCE</small></figcaption>
-        </figure>
+      <div class="demo-features">
+        <a class="demo-film" href="assets/demos/typing.mp4" data-title="Dexterous typing" data-source="https://x.com/wuji_global/status/2126161637845684349">
+          <img src="assets/demos/typing-cover.webp" alt="" loading="lazy" width="1000" height="562">
+          <span class="film-caption"><small>BASAL · WUJI hands</small><strong>Dexterous typing</strong></span>
+          <span class="film-play" aria-label="Play video">▶</span>
+        </a>
+        <a class="demo-film" href="assets/demos/xvla.mp4" data-title="Cloth folding" data-source="https://thu-air-dream.github.io/X-VLA/">
+          <img src="assets/demos/folding-cover.webp" alt="" loading="lazy" width="860" height="540">
+          <span class="film-caption"><small>X-VLA</small><strong>Cloth folding</strong></span>
+          <span class="film-play" aria-label="Play video">▶</span>
+        </a>
+      </div>
+      <div class="demo-index">
+        <a href="assets/demos/basal.mp4" data-title="Hello, BASAL!" data-source="https://x.com/BasalINT/status/2117598920402706657">Hello, BASAL! <span>Team film ↗</span></a>
+        <details><summary>Early research demos</summary>
+          <p><a href="assets/demos/early.mp4" data-title="Early research demos" data-source="">Play highlights ▷</a> · <a href="https://2toinf.github.io/UniAct/">UniAct</a> · <a href="https://2toinf.github.io/DecisionNCE/">DecisionNCE</a></p>
+        </details>
       </div>
       <dialog class="demo-viewer" aria-labelledby="playing-demo">
         <video controls playsinline preload="none" aria-labelledby="playing-demo"></video>
