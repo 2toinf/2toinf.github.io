@@ -19,8 +19,8 @@
   <link rel="icon" type="image/jpeg" href="assets/jinliang-profile.jpg">
   <link rel="preload" href="assets/jinliang-full.jpg" as="image">
   <link rel="stylesheet" href="main.css?v=20260723-icons">
-  <link rel="stylesheet" href="assets/demos/showcase.css?v=films">
-  <script defer src="assets/demos/showcase.js?v=films"></script>
+  <link rel="stylesheet" href="assets/demos/showcase.css?v=motion1">
+  <script defer src="assets/demos/showcase.js?v=motion1"></script>
 </head>
 
 <body>
@@ -71,21 +71,22 @@
     </section>
 
     <section class="section" id="demos" aria-labelledby="demos-title">
-      <h2 id="demos-title">Robot demos</h2>
-      <div class="demo-features">
-        <a class="demo-film" href="assets/demos/typing.mp4" data-title="Dexterous typing" data-source="https://x.com/wuji_global/status/2126161637845684349">
-          <img src="assets/demos/typing-cover.webp" alt="" loading="lazy" width="1000" height="562">
-          <span class="film-caption"><small>BASAL · WUJI hands</small><strong>Dexterous typing</strong></span>
-          <span class="film-play" aria-label="Play video">▶</span>
+      <header class="films-heading"><h2 id="demos-title">Robot demos</h2><button type="button" id="motion-toggle" hidden>Pause previews</button></header>
+      <div class="films">
+        <a class="film" href="assets/demos/team-film.mp4" data-title="Hello, BASAL!" data-source="https://x.com/BasalINT/status/2117598920402706657">
+          <video muted playsinline loop preload="none" aria-hidden="true" poster="assets/demos/team-still.webp" data-loop="assets/demos/team-loop.mp4"></video>
+          <span class="film-line"><strong>Hello, BASAL!</strong><small>Team film</small></span>
         </a>
-        <a class="demo-film" href="assets/demos/xvla.mp4" data-title="Cloth folding" data-source="https://thu-air-dream.github.io/X-VLA/">
-          <img src="assets/demos/folding-cover.webp" alt="" loading="lazy" width="860" height="540">
-          <span class="film-caption"><small>X-VLA</small><strong>Cloth folding</strong></span>
-          <span class="film-play" aria-label="Play video">▶</span>
+        <a class="film" href="assets/demos/typing.mp4" data-title="Dexterous typing" data-source="https://x.com/wuji_global/status/2126161637845684349">
+          <video muted playsinline loop preload="none" aria-hidden="true" poster="assets/demos/typing-still.webp" data-loop="assets/demos/typing-loop.mp4"></video>
+          <span class="film-line"><strong>Dexterous typing</strong><small>BASAL · WUJI</small></span>
+        </a>
+        <a class="film" href="assets/demos/xvla.mp4" data-title="Cloth folding" data-source="https://thu-air-dream.github.io/X-VLA/">
+          <video muted playsinline loop preload="none" aria-hidden="true" poster="assets/demos/folding-still.webp" data-loop="assets/demos/folding-loop.mp4"></video>
+          <span class="film-line"><strong>Cloth folding</strong><small>X-VLA</small></span>
         </a>
       </div>
       <div class="demo-index">
-        <a href="assets/demos/basal.mp4" data-title="Hello, BASAL!" data-source="https://x.com/BasalINT/status/2117598920402706657">Hello, BASAL! <span>Team film ↗</span></a>
         <details><summary>Early research demos</summary>
           <p><a href="assets/demos/early.mp4" data-title="Early research demos" data-source="">Play highlights ▷</a> · <a href="https://2toinf.github.io/UniAct/">UniAct</a> · <a href="https://2toinf.github.io/DecisionNCE/">DecisionNCE</a></p>
         </details>
